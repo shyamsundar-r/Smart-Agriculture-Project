@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Smart Agriculture AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🌱 Smart Agriculture AI</h1>
+
+  <div class="card">
+    <h3>Enter Soil & Weather Data</h3>
+
+    <div class="grid">
+      <input id="N" placeholder="Nitrogen">
+      <input id="P" placeholder="Phosphorus">
+      <input id="K" placeholder="Potassium">
+      <input id="temp" placeholder="Temperature">
+      <input id="humidity" placeholder="Humidity">
+      <input id="ph" placeholder="pH">
+      <input id="rainfall" placeholder="Rainfall">
+    </div>
+
+    <button onclick="predict()">Predict Crop</button>
+  </div>
+
+  <div class="result-card" id="resultCard">
+    <h3>🌾 Results</h3>
+    <p id="bestCrop"></p>
+    <ul id="topCrops"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
